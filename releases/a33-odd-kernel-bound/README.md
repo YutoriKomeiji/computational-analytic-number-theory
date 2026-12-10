@@ -4,6 +4,8 @@ Research evidence package — 25 November 2026; reproduction update 26 November 
 
 Author: Akihisa Ono (YutoriKomeiji). AI-assisted research and implementation: Luminalia 9 Sisters using ChatGPT. Human author responsible for release and claims.
 
+**A33 v1** — *Certified odd-sector Schur bounds and finite Legendre support for symmetric distance kernels*. [Zenodo DOI](https://doi.org/10.5281/zenodo.25035074) · [alphaXiv](https://www.alphaxiv.org/abs/2612.odd-sector-schur-bounds-legendre-support). The certificates described below document the earlier bounds of 0.119 and 0.101.
+
 ## Target and analytic premises
 
 Set $L=\log 7$, $A=L/2$, and define $\rho(0)=1/4$ and
