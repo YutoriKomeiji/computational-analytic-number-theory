@@ -4,7 +4,7 @@ A public-facing home for carefully scoped computational research, reproducible v
 
 ## Status
 
-**Five supporting research packages are now available.** The full manuscripts are in preparation. This repository is not a claim to have proved the Riemann hypothesis (RH), generalized RH, or any other open problem.
+**Five supporting research packages are now available.** The weighted-variance preprint v0.11 is available; other manuscripts are in preparation. This repository is not a claim to have proved the Riemann hypothesis (RH), generalized RH, or any other open problem.
 
 This public repository is **separate from the private internal research workspace**. It has its own history and will contain only separately reviewed, explicitly approved public release packages. Unpublished notes, internal evidence archives, raw session logs, credentials, and private repository history are not mirrored.
 
@@ -16,7 +16,7 @@ This public repository is **separate from the private internal research workspac
 | [Boundary-jet and affine connection formulas](releases/a30-legendre-boundary-jet/) | Exact finite Legendre integral identities and prior-art discussion | Classical formulas; no claim of numerical superiority or general novelty. |
 | [Odd-sector symmetric-kernel bound](releases/a33-odd-kernel-bound/) | Analytic premises and two exact rational Python checkers | Upper bounds below 0.119 (endpoint estimate) and 0.101 (16-cell partition) for the same kernel and odd subspace; not an optimal norm or external peer-reviewed result. |
 | [Conditional finite-rank inertia margins](releases/a15-conditional-inertia/) | Classical min-max implication and rational margin check | Conditional 549-dimensional instance; complete matrix premises not independently reproduced. |
-| [Weighted variance and prime-bin estimates](releases/a16-a17-weighted-variance/) | Exact block identity and conditional chosen-center Stieltjes estimate | Continuous reference bound for harmonic bins; discrepancy and higher-prime-power terms and full all-parameter result not certified here. |
+| [Weighted variance and prime-bin estimates](releases/a16-a17-weighted-variance/) | Method reference and [preprint v0.11 PDF](releases/a16-a17-weighted-variance/manuscript-v0.11/Ono_Weighted_Least_Squares_Energy_v0.11.pdf) with reproducible source archive | Prime-only exact logarithmic asymptotic and explicit upper bound; asymptotic comparison with nondivisor prime powers. Not independently peer reviewed; no RH implication. |
 
 Further material is in preparation on full finite-rank certificate reconstruction, weighted-variance discrepancy bounds, and parameter-family operator certificates. These are research directions, not announcements of completed or accepted papers. Releases are selective and may be revised as independent checks and literature comparisons proceed.
 
