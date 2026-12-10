@@ -2,6 +2,8 @@
 
 Research method reference — 26 November 2026. Author: Akihisa Ono (YutoriKomeiji). AI-assisted derivation, checking and writing: Luminalia 9 Sisters using ChatGPT. The human author is responsible for the claims. No external peer review.
 
+**A16/A17 v0.11** — *Weighted least-squares energy in harmonic bins of primes*. [Zenodo DOI](https://doi.org/10.5281/zenodo.25034086) · [alphaXiv](https://www.alphaxiv.org/abs/2612.weighted-least-squares-prime-bins). This package documents the associated research method.
+
 ## 1. Exact block decomposition and a false shortcut
 
 For a finite nonempty set $X$ of real observations $y_i$ with positive weights $w_i$, put $W_X=\sum w_i$, $\mu_X=\sum w_i y_i/W_X$, and $V_X=\min_c\sum w_i(y_i-c)^2$. For disjoint nonempty blocks $P,Q$,
