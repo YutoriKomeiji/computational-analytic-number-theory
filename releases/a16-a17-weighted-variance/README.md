@@ -57,3 +57,13 @@ where $\gamma$ is Euler's constant. Indeed $\sum_{m=1}^N c_m=\log(N+1)-2H_{2N+1}
 The exact block identity, least-squares minimization and Stieltjes integration by parts are classical. Related computational variance literature: Chan, Golub and LeVeque, *Algorithms for Computing the Sample Variance: Analysis and Recommendations* (1983), DOI 10.1080/00031305.1983.10483115. For explicit Chebyshev discrepancy estimates see Broadbent, Kadiri, Lumley, Ng and Wilk, arXiv:2002.11068. No particular numerical discrepancy constant from that work is asserted here. The prime-bin construction is a method reference, not a novelty claim or an all-parameter certificate. The full finite/analytic source reconstruction, penalty terms and higher-power corrections are outside this note. No RH claim follows.
 
 Original note offered under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) to the extent rights are held by the author. Third-party references are not relicensed.
+
+## 5. Preprint v0.11 — 10 December 2026
+
+[PDF](manuscript-v0.11/Ono_Weighted_Least_Squares_Energy_v0.11.pdf) · [TeX, figures, data and reproduction scripts](manuscript-v0.11/Ono_A16A17_v0.11_source.zip).
+
+Akihisa Ono, *Weighted least-squares energy in harmonic bins of primes*. The preprint derives the exact limiting coefficient $2-2\log 2-\gamma$ for complete prime sets, the uniform prime-subset bound with intercept 1.465 for integers $k\ge3594641$, and the same limiting coefficient for the nondivisor prime-power energy defined by Desogus. The prime-only intercept is not transferred. The historical method note above remains unchanged in scope. Prior-art comparison includes Desogus V4 and its supplementary arithmetic audit; no universal novelty or RH claim is made.
+
+Unzip the archive and run `python check_v0_7_constants.py` (seven exact rational comparisons); `python make_figures.py` regenerates the illustrative data and figures with NumPy and Matplotlib. Run `pdflatex -interaction=nonstopmode -halt-on-error main.tex` twice to build. Numerical diagnostics are not a proof certificate. See the archive README for dependencies and scope. Substantial ChatGPT assistance (Luminalia 9 Sisters) is disclosed in the manuscript, including AI drafting. The author is responsible. Not independently peer reviewed or formally verified.
+
+Original manuscript, figures, data and documentation: CC BY 4.0 to the extent rights are held by the author. Original Python scripts: MIT (license included in archive). Third-party references and software are not relicensed. See [digest inventory](../../SHA256SUMS).
