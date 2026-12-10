@@ -4,9 +4,14 @@ A public-facing home for carefully scoped computational research, reproducible v
 
 ## Status
 
-**Five supporting research packages are now available.** The weighted-variance preprint v0.11 is available; other manuscripts are in preparation. This repository is not a claim to have proved the Riemann hypothesis (RH), generalized RH, or any other open problem.
+**Five supporting research packages are now available.** This repository is not a claim to have proved the Riemann hypothesis (RH), generalized RH, or any other open problem.
 
 This public repository is **separate from the private internal research workspace**. It has its own history and will contain only separately reviewed, explicitly approved public release packages. Unpublished notes, internal evidence archives, raw session logs, credentials, and private repository history are not mirrored.
+
+## Published preprints
+
+- **A16/A17 v0.11** — *Weighted least-squares energy in harmonic bins of primes*. [Zenodo DOI](https://doi.org/10.5281/zenodo.25034086) · [alphaXiv](https://www.alphaxiv.org/abs/2612.weighted-least-squares-prime-bins).
+- **A33 v1** — *Certified odd-sector Schur bounds and finite Legendre support for symmetric distance kernels*. [Zenodo DOI](https://doi.org/10.5281/zenodo.25035074) · [alphaXiv](https://www.alphaxiv.org/abs/2612.odd-sector-schur-bounds-legendre-support).
 
 ## Research packages
 
