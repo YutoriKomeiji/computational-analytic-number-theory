@@ -1,6 +1,8 @@
 # A24 — Source-preserving Gaussian quadrature and a finite shifted-inertia computation
 
-**Status: preliminary finite-dimensional computational research package.** This material records a historically executed, source-pinned 512-bit interval computation. An independent full certificate check and external mathematical peer review have **not** been performed as part of this release. It is **not** a proof of the Riemann hypothesis or generalized RH, and is not an arXiv paper or refereed publication.
+**Current preprint: A24 v0.4g, published 11 December 2026.** [Zenodo DOI](https://doi.org/10.5281/zenodo.25079765) · [alphaXiv](https://www.alphaxiv.org/abs/2612.translated-legendre-matrices-finite-inertia) · [PDF](manuscript-v0.4g/A24_v0_4g.pdf) (CC BY 4.0; SHA-256 `b002129df6685e164e99c7ad80ed51349f4c74d4299667b242973a2428a74107`). The preprint reports finite shifted inertia (6,0,94) at shift 0.64 for its specified matrix and assumptions. The historical package below concerns a distinct calculation at shift 0.70; its original exit status and evidence limits remain unchanged. Full Lean formalization and external peer review are not established.
+
+**Status of the historical computational package:** This material records a historically executed, source-pinned 512-bit interval computation. An independent full certificate check and external mathematical peer review have **not** been performed as part of this release. The historical material is **not** a proof of the Riemann hypothesis or generalized RH; the current preprint is not a refereed publication.
 
 ## Result at its actual scope
 
