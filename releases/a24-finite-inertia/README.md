@@ -67,3 +67,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Lean 4 companion (partial)
+
+[Y7O2GapBudget.lean](../../lean/DAN42/Y7O2GapBudget.lean) contains historically typechecked scalar shift and budget implications. The actual matrix/certificate binding and full finite inertia theorem remain outside the initial public Lean companion; the separately recorded frozen row arithmetic replay is not included in this batch. See [reproduction and scope](../../lean/README.md).

@@ -47,3 +47,7 @@ Independent, technically specific reviews, reproduction reports, falsification a
 ## Release boundary
 
 This index documents the repository's purpose, public packages and verification standards. Publication of research results, datasets, manuscripts or contact with third-party projects remains subject to explicit owner approval of the exact content and destination. No external RH proof or participation status is asserted here.
+
+## Lean 4 formalization companions
+
+The [Lean 4 companion](lean/) contains selected, historically typechecked modules for A16/A17, A33 and A24, pinned dependencies, reproduction instructions, source digests and proof boundaries. Partial formalization only; no entire paper or RH/GRH result is asserted to be machine-verified. No fresh public CI run is claimed.

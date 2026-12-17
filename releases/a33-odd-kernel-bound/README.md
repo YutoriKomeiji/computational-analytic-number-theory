@@ -88,3 +88,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Lean 4 companion (partial)
+
+[GammaRho](../../lean/DAN42/GammaRho.lean), [GammaSectorSupport](../../lean/DAN42/GammaSectorSupport.lean) and [GammaOperatorSupport](../../lean/DAN42/GammaOperatorSupport.lean) contain historically typechecked pointwise kernel and conditional scalar monotone-fold lemmas. The final operator bound below 0.070 is not fully formalized. See [reproduction and scope](../../lean/README.md).

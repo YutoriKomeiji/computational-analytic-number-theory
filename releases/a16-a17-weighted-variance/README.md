@@ -69,3 +69,7 @@ Akihisa Ono, *Weighted least-squares energy in harmonic bins of primes*. The pre
 Unzip the archive and run `python check_v0_7_constants.py` (seven exact rational comparisons); `python make_figures.py` regenerates the illustrative data and figures with NumPy and Matplotlib. Run `pdflatex -interaction=nonstopmode -halt-on-error main.tex` twice to build. Numerical diagnostics are not a proof certificate. See the archive README for dependencies and scope. Substantial ChatGPT assistance (Luminalia 9 Sisters) is disclosed in the manuscript, including AI drafting. The author is responsible. Not independently peer reviewed or formally verified.
 
 Original manuscript, figures, data and documentation: CC BY 4.0 to the extent rights are held by the author. Original Python scripts: MIT (license included in archive). Third-party references and software are not relicensed. See [digest inventory](../../SHA256SUMS).
+
+## Lean 4 companion (partial)
+
+[WeightedANOVA.lean](../../lean/DAN42/WeightedANOVA.lean) contains the historically typechecked finite energy algebra for v0.11 Section 1. The limiting coefficient, explicit bound and prime-power transfer remain outside this Lean companion. See [reproduction and scope](../../lean/README.md).

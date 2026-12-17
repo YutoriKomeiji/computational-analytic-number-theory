@@ -1,0 +1,86 @@
+{
+  "schema": "lean-companion-provenance-v1",
+  "date": "2026-12-18 JST",
+  "author": "Akihisa Ono",
+  "ai_assistance": "Luminalia 9 Sisters using ChatGPT",
+  "approval": "Owner approved publication of five selected modules, build setup, documentation and license on 2026-12-18 JST.",
+  "public_repository": "YutoriKomeiji/computational-analytic-number-theory",
+  "source": "Exact selected files from the author's internal research source; internal history and private URLs are not distributed.",
+  "lean": "4.15.0",
+  "mathlib": "9837ca9d65d9de6fad1ef4381750ca688774e608",
+  "sources": [
+    {
+      "public_path": "lean/DAN42/WeightedANOVA.lean",
+      "source_commit": "d46514fcfda5cbfe8bde33f28832dafd8117cbce",
+      "source_blob": "dbe4f7732a29edf4a73acef7157ea2b5882e0d91",
+      "sha256": "83361b16112b91b22556e76b99ccd65c08014ca814085e7ee285da486ac0e9d7",
+      "historical_result": "TYPECHECKED (source scope only)"
+    },
+    {
+      "public_path": "lean/DAN42/GammaRho.lean",
+      "source_commit": "3a222847e1494b5912d1d1bfdb5e4953459a45cb",
+      "source_blob": "841ebcabecd519a17cfe40a9b5f3bae2ebb52aca",
+      "sha256": "d511ace19e7d1521cf447b6a919719ddb99314d9726c453216afc68f369d7ff5",
+      "historical_result": "TYPECHECKED (source scope only)"
+    },
+    {
+      "public_path": "lean/DAN42/GammaSectorSupport.lean",
+      "source_commit": "3a222847e1494b5912d1d1bfdb5e4953459a45cb",
+      "source_blob": "b0b29c3a6f47d8d1438e9c2213f8d873c22e83f1",
+      "sha256": "dacb475b15a9f7d4cd8612dd261b20872d1d1ef29eb04208deba1460d9a02c3c",
+      "historical_result": "TYPECHECKED (source scope only)"
+    },
+    {
+      "public_path": "lean/DAN42/GammaOperatorSupport.lean",
+      "source_commit": "3a222847e1494b5912d1d1bfdb5e4953459a45cb",
+      "source_blob": "96dacda56ba79e74924e9201c0cb16003eadb0aa",
+      "sha256": "be552bff9ca8d83458abb4bf55cf4c129ed95b41310cd990c8258f79bfbd0903",
+      "historical_result": "TYPECHECKED (source scope only)"
+    },
+    {
+      "public_path": "lean/DAN42/Y7O2GapBudget.lean",
+      "source_commit": "116fab96fe1ab01882568e936c878d574cac28f1",
+      "source_blob": "962886131245e520353400bbc10db00e659278d6",
+      "sha256": "09bcb740ed5bde06f545261a3e12315da9ecc3789e81b45bc35f66e9a8bb7c25",
+      "historical_result": "TYPECHECKED (source scope only)"
+    }
+  ],
+  "build_sources": [
+    {
+      "public_path": "lean/lean-toolchain",
+      "source_commit": "116fab96fe1ab01882568e936c878d574cac28f1",
+      "source_blob": "d0eb99ff68d76c831521c84404ad1fd549f51ac0",
+      "sha256": "aff3a276fcd1daa6f311e07baf168d5c0c89a3ddad4cd4e8de3e2ec779504e46"
+    },
+    {
+      "public_path": "lean/lakefile.lean",
+      "source_commit": "116fab96fe1ab01882568e936c878d574cac28f1",
+      "source_blob": "f91ae0e59398569b1f19fa8cf26b1066b2b2a8bd",
+      "sha256": "32de31aacad8e478fba4bb3bc151a409bd3d0af1585aace5b23a023308e493ca"
+    }
+  ],
+  "historical_receipts": [
+    {
+      "paper": "A16/A17",
+      "run": "48491387451",
+      "job": "148962866440",
+      "scope": "WeightedANOVA module built, unrelated aggregate error; four axiom prints standard only"
+    },
+    {
+      "paper": "A16/A17 and A33",
+      "run": "48567238102",
+      "job": "149225253028",
+      "scope": "successful aggregate, pinned GammaOperatorSupport source and WeightedANOVA; named gap lemma axiom audit standard only"
+    },
+    {
+      "paper": "A24",
+      "run": "48685232525",
+      "job": "149646119514",
+      "scope": "successful aggregate, three scalar A24 axiom audits standard only"
+    }
+  ],
+  "public_build": "NOT_RUN; new aggregate file not independently typechecked",
+  "license_code": "MIT",
+  "license_docs": "CC BY 4.0",
+  "proof_ceiling": "Partial named lemmas only, not complete paper formalization or RH/GRH proof."
+}

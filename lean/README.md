@@ -1,0 +1,34 @@
+# Lean 4 companion: three published preprints
+
+Released 2026-12-18 (JST). Author: Akihisa Ono (YutoriKomeiji). AI-assisted mathematical exploration, implementation, checking and documentation: Luminalia 9 Sisters using ChatGPT. The human author is responsible for the release and claims.
+
+This is a partial formalization companion, not a fully formalized paper, an independent peer review, or a proof of RH/GRH.
+
+## Build and inspect
+
+Install Elan and Git. From this directory:
+
+```sh
+lake update
+lake exe cache get
+lake build
+lake env lean DAN42/WeightedANOVA.lean
+lake env lean DAN42/GammaOperatorSupport.lean
+lake env lean DAN42/Y7O2GapBudget.lean
+```
+
+Lean 4.15.0 and Mathlib commit `9837ca9d65d9de6fad1ef4381750ca688774e608` are pinned. The Lake manifest is resolved by Lake; the public aggregate import file is new. The listed commands are reproduction instructions, not a claim that a fresh public build has already run. For source integrity run `sha256sum -c SHA256SUMS` from this directory. See [provenance](PROVENANCE.json).
+
+## Evidence and theorem correspondence
+
+| Paper | Exact checked modules and scope | Remaining obligations |
+| --- | --- | --- |
+| [A16/A17 v0.11](../releases/a16-a17-weighted-variance/) | [WeightedANOVA](DAN42/WeightedANOVA.lean): exact two-block identity, finite weighted-energy expansion/completion of squares/minimizer, empty/singleton cases, fixed-center monotonicity, prime first/second moments (Section 1). Eight new scripts compiled on 2026-12-10; four printed axiom lists contain only propext, Classical.choice, Quot.sound. Same module subsequently built in the successful aggregate. | Full minimized subset monotonicity, harmonic-bin/PNT analysis, effective bound, prime-power asymptotic transfer. |
+| [A33 v1](../releases/a33-odd-kernel-bound/) | [GammaRho](DAN42/GammaRho.lean), [GammaSectorSupport](DAN42/GammaSectorSupport.lean), [GammaOperatorSupport](DAN42/GammaOperatorSupport.lean): pointwise rho bounds, scalar kernel subtraction/reflection/affine support, monotone-fold cell upper and gap (Theorem 1, conditional scalar implications). Aggregate compiled 2026-12-10; gap axiom audit lists only the three standard axioms above. | Concrete primitive/cell hypotheses, exact rational enclosure linkage, L² odd-sector transport and final operator bound below 0.070, full Legendre support formalization. |
+| [A24 v0.4g](../releases/a24-finite-inertia/) | [Y7O2GapBudget](DAN42/Y7O2GapBudget.lean): scalar strict shift transport, conditional restored scalar bounds and midpoint budget identities. Aggregate compiled 2026-12-11; each of the three named new lemmas lists only the three standard axioms above. | Weyl/actual matrix binding, full finite inertia implication, operator bridge; frozen interval row-radius replay is a separately recorded internal result and is not distributed in this initial companion. |
+
+Historical exact-source build receipts are summarized in the provenance file. They refer to the prior internal checked source, not externally accessible job logs or a new public CI run. Full mathematical proofs require the stated hypotheses and remaining obligations. No `sorry` or `admit` placeholders were identified in the exported theorem code.
+
+## Licenses
+
+Original Lean sources and build code: [MIT](LICENSE). This documentation and provenance metadata: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), to the extent rights are held by the author. Mathlib and third-party software retain their own licenses; no third-party dependency is vendored here.
