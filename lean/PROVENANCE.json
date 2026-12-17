@@ -3,7 +3,7 @@
   "date": "2026-12-18 JST",
   "author": "Akihisa Ono",
   "ai_assistance": "Luminalia 9 Sisters using ChatGPT",
-  "approval": "Owner approved publication of five selected modules, build setup, documentation and license on 2026-12-18 JST.",
+  "approval": "Owner approved publication of five selected modules, build setup, documentation and license on 2026-12-18 JST. On 2026-12-18 JST the owner approved the updated A16/A17 module and associated documentation conditional on successful CI and axiom audit; same licenses.",
   "public_repository": "YutoriKomeiji/computational-analytic-number-theory",
   "source": "Exact selected files from the author's internal research source; internal history and private URLs are not distributed.",
   "lean": "4.15.0",
@@ -11,9 +11,9 @@
   "sources": [
     {
       "public_path": "lean/DAN42/WeightedANOVA.lean",
-      "source_commit": "d46514fcfda5cbfe8bde33f28832dafd8117cbce",
-      "source_blob": "dbe4f7732a29edf4a73acef7157ea2b5882e0d91",
-      "sha256": "83361b16112b91b22556e76b99ccd65c08014ca814085e7ee285da486ac0e9d7",
+      "source_commit": "f56d7c15020f58f0334e6d800ee855c4993ad066",
+      "source_blob": "127c9e9be067a330fc720cccc6313aff7332b72e",
+      "sha256": "d3be82d2ff15896de6757d422666ec94418946f9ed2922c4e77f1537bbb8a747",
       "historical_result": "TYPECHECKED (source scope only)"
     },
     {
@@ -77,10 +77,31 @@
       "run": "48685232525",
       "job": "149646119514",
       "scope": "successful aggregate, three scalar A24 axiom audits standard only"
+    },
+    {
+      "paper": "A16/A17",
+      "run": "50098245566",
+      "job": "154462609446",
+      "scope": "Initial build failed due to reserved variable identifier partial in head/tail lemma; five named axiom prints standard only. No aggregate success."
+    },
+    {
+      "paper": "A16/A17",
+      "run": "50102389378",
+      "job": "154477152876",
+      "scope": "Corrected exact source aggregate succeeded; six new named theorem axiom prints contain only propext, Classical.choice, Quot.sound."
     }
   ],
   "public_build": "NOT_RUN; new aggregate file not independently typechecked",
   "license_code": "MIT",
   "license_docs": "CC BY 4.0",
-  "proof_ceiling": "Partial named lemmas only, not complete paper formalization or RH/GRH proof."
+  "proof_ceiling": "Partial named lemmas only, not complete paper formalization or RH/GRH proof.",
+  "previous_source_versions": [
+    {
+      "public_path": "lean/DAN42/WeightedANOVA.lean",
+      "source_commit": "d46514fcfda5cbfe8bde33f28832dafd8117cbce",
+      "source_blob": "dbe4f7732a29edf4a73acef7157ea2b5882e0d91",
+      "sha256": "83361b16112b91b22556e76b99ccd65c08014ca814085e7ee285da486ac0e9d7",
+      "historical_result": "TYPECHECKED (source scope only)"
+    }
+  ]
 }
