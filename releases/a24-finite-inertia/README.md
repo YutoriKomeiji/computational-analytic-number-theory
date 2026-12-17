@@ -70,4 +70,8 @@ SOFTWARE.
 
 ## Lean 4 companion (partial)
 
-[Y7O2GapBudget.lean](../../lean/DAN42/Y7O2GapBudget.lean) contains historically typechecked scalar shift and budget implications. The actual matrix/certificate binding and full finite inertia theorem remain outside the initial public Lean companion; the separately recorded frozen row arithmetic replay is not included in this batch. See [reproduction and scope](../../lean/README.md).
+[Y7O2GapBudget.lean](../../lean/DAN42/Y7O2GapBudget.lean) contains historically typechecked scalar shift and budget implications. The actual matrix/certificate binding and full finite inertia theorem remain outside the initial public Lean companion; the separately recorded frozen row arithmetic replay is now available as a supplementary release. See [reproduction and scope](../../lean/README.md).
+
+## Frozen certificate and exact Lean row replay (v0.4g)
+
+[Data, checkers and regeneration instructions](../../lean/a24/): the exact frozen 100-row congruence data, independent integer witness checker, spectral checker and deterministic Lean generator. This supplements (rather than replaces) the historical 0.70 runner described above. Matrix enclosure and full paper formalization remain separate obligations.
